@@ -1,0 +1,40 @@
+[
+  {
+    "id": "youtube",
+    "title": "MarginFlow on YouTube",
+    "url": "https://www.youtube.com/",
+    "category": "Social",
+    "description": "Watch MarginFlow videos and deep-dives.",
+    "featured": true
+  },
+  {
+    "id": "telegram",
+    "title": "Join our Telegram",
+    "url": "https://t.me/",
+    "category": "Community",
+    "description": "Get updates, resources, and community news.",
+    "featured": true
+  },
+  {
+    "id": "ai-tools",
+    "title": "AI Tools Directory",
+    "url": "https://chatgpt.com/",
+    "category": "AI Tools",
+    "description": "Explore AI tools and productivity workflows.",
+    "featured": true
+  },
+  {
+    "id": "saas",
+    "title": "SaaS Resources",
+    "url": "https://www.producthunt.com/",
+    "category": "SaaS",
+    "description": "Discover software products and useful services."
+  },
+  {
+    "id": "github",
+    "title": "Open-source Projects",
+    "url": "https://github.com/",
+    "category": "Development",
+    "description": "Explore code, repositories, and developer tools."
+  }
+]

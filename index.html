@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071012" />
+  <meta name="description" content="MarginFlow — Higher Margins Through Smart Software. Explore AI workflows, SaaS tools, and practical resources." />
+  <title>MarginFlow | Smart Software & AI Workflows</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="hero">
+    <img class="banner" src="assets/marginflow-banner.webp" alt="MarginFlow banner" />
+    <div class="hero-shade"></div>
+    <div class="profile">
+      <div class="eyebrow">CASH FLOW <span>·</span> AI WORKFLOWS <span>·</span> SAAS</div>
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">▥</div>
+        <h1>MarginFlow</h1>
+      </div>
+      <p class="tagline">Higher Margins Through Smart Software</p>
+      <p class="schedule">New Deep-Dives Every Tue, Thu &amp; Sat</p>
+      <div class="socials" id="socials"></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="intro">
+      <div>
+        <p class="section-kicker">THE MARGINFLOW DIRECTORY</p>
+        <h2>Tools that move your business forward.</h2>
+        <p class="muted">Explore our hand-picked software, AI workflows, tutorials, and resources.</p>
+      </div>
+      <div class="stats"><strong id="link-count">0</strong><span>resources</span></div>
+    </section>
+
+    <section class="toolbar" aria-label="Search and filters">
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search 10,000+ resources..." autocomplete="off" />
+      </label>
+      <select id="category-filter" aria-label="Filter by category">
+        <option value="all">All categories</option>
+      </select>
+      <select id="sort-filter" aria-label="Sort links">
+        <option value="featured">Featured first</option>
+        <option value="az">Name A–Z</option>
+        <option value="newest">Newest first</option>
+      </select>
+    </section>
+
+    <nav class="chips" id="category-chips" aria-label="Categories"></nav>
+    <section class="link-grid" id="link-grid" aria-live="polite"></section>
+    <div class="empty hidden" id="empty-state">No resources found. Try another search.</div>
+    <div class="load-row"><button id="load-more" class="button secondary hidden">Load more</button></div>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> MarginFlow</span>
+    <span>Built for smarter workflows.</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

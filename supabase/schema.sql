@@ -37,11 +37,34 @@ for each row execute procedure public.handle_new_user();
 create or replace function public.is_marginflow_admin()
 returns boolean language sql stable security definer set search_path = ''
 as $$
-  select exists (select 1 from public.profiles where id = (select auth.uid()) and role = 'admin');
+  select exists (
+    select 1 from public.profiles
+    where id = (select auth.uid()) and role = 'admin'
+  );
 $$;
+
+create or replace function public.set_resource_updated_at()
+returns trigger language plpgsql set search_path = ''
+as $$
+begin
+  new.updated_at = now();
+  return new;
+end;
+$$;
+
+drop trigger if exists set_resources_updated_at on public.resources;
+create trigger set_resources_updated_at before update on public.resources
+for each row execute procedure public.set_resource_updated_at();
 
 alter table public.profiles enable row level security;
 alter table public.resources enable row level security;
+
+-- Explicit grants are required in addition to RLS policies.
+grant usage on schema public to anon, authenticated;
+grant select on public.resources to anon, authenticated;
+grant select, update on public.profiles to authenticated;
+grant insert, update, delete on public.resources to authenticated;
+grant execute on function public.is_marginflow_admin() to anon, authenticated;
 
 drop policy if exists "Users can read own profile" on public.profiles;
 create policy "Users can read own profile" on public.profiles

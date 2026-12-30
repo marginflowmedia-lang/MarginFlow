@@ -1,40 +1,68 @@
 [
   {
-    "id": "youtube",
-    "title": "MarginFlow on YouTube",
-    "url": "https://www.youtube.com/",
-    "category": "Social",
-    "description": "Watch MarginFlow videos and deep-dives.",
+    "id": "partnerstack",
+    "title": "PartnerStack",
+    "url": "https://partnerstack.com/",
+    "category": "Affiliate Software & Tools",
+    "description": "Partner ecosystem and affiliate program management platform.",
     "featured": true
   },
   {
-    "id": "telegram",
-    "title": "Join our Telegram",
-    "url": "https://t.me/",
-    "category": "Community",
-    "description": "Get updates, resources, and community news.",
+    "id": "impact",
+    "title": "impact.com",
+    "url": "https://impact.com/",
+    "category": "Affiliate Software & Tools",
+    "description": "Partnership management platform for brands and creators."
+  },
+  {
+    "id": "rewardful",
+    "title": "Rewardful",
+    "url": "https://www.rewardful.com/",
+    "category": "Affiliate Software & Tools",
+    "description": "Affiliate and referral tracking for subscription businesses."
+  },
+  {
+    "id": "gumroad",
+    "title": "Gumroad",
+    "url": "https://gumroad.com/",
+    "category": "Digital Products",
+    "description": "Sell digital downloads, memberships, and creator products.",
     "featured": true
   },
   {
-    "id": "ai-tools",
-    "title": "AI Tools Directory",
-    "url": "https://chatgpt.com/",
-    "category": "AI Tools",
-    "description": "Explore AI tools and productivity workflows.",
+    "id": "lemonsqueezy",
+    "title": "Lemon Squeezy",
+    "url": "https://www.lemonsqueezy.com/",
+    "category": "Digital Products",
+    "description": "Platform for selling digital products and software."
+  },
+  {
+    "id": "canva",
+    "title": "Canva",
+    "url": "https://www.canva.com/",
+    "category": "Online Services",
+    "description": "Online design and content creation service."
+  },
+  {
+    "id": "clickup",
+    "title": "ClickUp",
+    "url": "https://clickup.com/",
+    "category": "Online Services",
+    "description": "Project management and team productivity workspace.",
     "featured": true
   },
   {
-    "id": "saas",
-    "title": "SaaS Resources",
-    "url": "https://www.producthunt.com/",
-    "category": "SaaS",
-    "description": "Discover software products and useful services."
+    "id": "coursera",
+    "title": "Coursera",
+    "url": "https://www.coursera.org/",
+    "category": "Courses & Learning",
+    "description": "Online courses and professional learning programs."
   },
   {
-    "id": "github",
-    "title": "Open-source Projects",
-    "url": "https://github.com/",
-    "category": "Development",
-    "description": "Explore code, repositories, and developer tools."
+    "id": "udemy",
+    "title": "Udemy",
+    "url": "https://www.udemy.com/",
+    "category": "Courses & Learning",
+    "description": "Marketplace for online courses and skill development."
   }
 ]

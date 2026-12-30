@@ -13,6 +13,7 @@ MarginFlow is a responsive resource directory for discovering affiliate software
 Open `/admin.html` after deployment. The dashboard uses Supabase email/password authentication and supports creating, editing, publishing/unpublishing, and deleting directory resources. The page is not a public signup form: new Supabase users receive the `viewer` role and must be explicitly promoted by the project owner to `admin`.
 
 ## Supabase setup
+The SQL setup seeds nine starter resources across the four categories and can be re-run without duplicating those starter URLs.
 Follow [SETUP.md](SETUP.md) and run [supabase/schema.sql](supabase/schema.sql) in the Supabase SQL Editor. Then add the Supabase Project URL and public anon/publishable key to `config.js`.
 
 **Security:** only the public anon/publishable key belongs in `config.js`. Never commit a Supabase service-role key, database password, or other secret to this public repository. Row Level Security policies enforce admin-only writes.

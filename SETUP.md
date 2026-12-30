@@ -9,7 +9,7 @@
 
 ## Supabase setup (one time)
 1. Create a project at https://supabase.com/dashboard and wait until it is ready.
-2. Open **SQL Editor → New query**, paste all of `supabase/schema.sql`, and run it.
+2. Open **SQL Editor → New query**, paste all of `supabase/schema.sql`, and run it. This creates the tables, security policies, and nine starter directory entries (re-running the seed will not duplicate their URLs).
 3. Open your project's **Project Settings → API** (or **Data API**) and copy the Project URL and public anon/publishable key.
 4. Edit `config.js` and set `url` and `anonKey` to those two public values. Never use a service_role/secret key in browser code or this public repository.
 5. In **Authentication → Users**, create your own user with your email and a strong password. Confirm the email if required by your Auth settings.

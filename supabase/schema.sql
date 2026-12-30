@@ -90,6 +90,21 @@ drop policy if exists "Admins can delete resources" on public.resources;
 create policy "Admins can delete resources" on public.resources
 for delete to authenticated using (public.is_marginflow_admin());
 
+-- Keep starter URLs unique so this seed is safe to run more than once.
+create unique index if not exists resources_url_unique_idx on public.resources(url);
+insert into public.resources (title, url, category, description, featured, is_active)
+values
+  ('PartnerStack', 'https://partnerstack.com/', 'Affiliate Software & Tools', 'Partner ecosystem and affiliate program management platform.', true, true),
+  ('impact.com', 'https://impact.com/', 'Affiliate Software & Tools', 'Partnership management platform for brands and creators.', false, true),
+  ('Rewardful', 'https://www.rewardful.com/', 'Affiliate Software & Tools', 'Affiliate and referral tracking for subscription businesses.', false, true),
+  ('Gumroad', 'https://gumroad.com/', 'Digital Products', 'Sell digital downloads, memberships, and creator products.', true, true),
+  ('Lemon Squeezy', 'https://www.lemonsqueezy.com/', 'Digital Products', 'Platform for selling digital products and software.', false, true),
+  ('Canva', 'https://www.canva.com/', 'Online Services', 'Online design and content creation service.', false, true),
+  ('ClickUp', 'https://clickup.com/', 'Online Services', 'Project management and team productivity workspace.', true, true),
+  ('Coursera', 'https://www.coursera.org/', 'Courses & Learning', 'Online courses and professional learning programs.', false, true),
+  ('Udemy', 'https://www.udemy.com/', 'Courses & Learning', 'Marketplace for online courses and skill development.', false, true)
+on conflict (url) do nothing;
+
 create index if not exists resources_public_category_idx on public.resources(category) where is_active = true;
 create index if not exists resources_featured_idx on public.resources(featured desc);
 
